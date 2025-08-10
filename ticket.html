@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flight Ticket Booking</title>
+    <link rel="stylesheet" href="stylee.css" />
+</head>
+
+<body>
+    <div class="booking-container">
+        <h1>✈️ Flight Ticket Booking</h1>
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Full Name" required />
+            <input type="email" id="email" placeholder="Email Address" required />
+            <input type="text" id="from" placeholder="From (City)" required />
+            <input type="text" id="to" placeholder="To (City)" required />
+            <input type="date" id="date" required />
+            <select id="seatType" required>
+                <option value="">Select Seat Type</option>
+                <option value="Economy">Economy</option>
+                <option value="Business">Business</option>
+                <option value="First Class">First Class</option>
+            </select>
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

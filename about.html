@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Airplane</title>
+    <style>
+        body {
+            background-color: #87CEEB;
+            /* Sky blue */
+            overflow: hidden;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .sky {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .airplane {
+            position: absolute;
+            width: 200px;
+            height: 60px;
+            animation: fly 15s linear infinite;
+        }
+
+        .body {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background-color: white;
+            border-radius: 30px 10px 10px 30px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .tail {
+            position: absolute;
+            left: 10px;
+            top: 5px;
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 30px solid #f8f8f8;
+            transform: rotate(-45deg);
+        }
+
+        .wing {
+            position: absolute;
+            left: 50px;
+            top: -15px;
+            width: 100px;
+            height: 20px;
+            background-color: #f8f8f8;
+            border-radius: 5px;
+            transform: rotate(5deg);
+        }
+
+        .window {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background-color: #87CEEB;
+            border-radius: 50%;
+            border: 2px solid #333;
+        }
+
+        .window-1 {
+            left: 40px;
+            top: 8px;
+        }
+
+        .window-2 {
+            left: 70px;
+            top: 8px;
+        }
+
+        .window-3 {
+            left: 100px;
+            top: 8px;
+        }
+
+        .cloud {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            opacity: 0.8;
+        }
+
+        @keyframes fly {
+            0% {
+                transform: translateX(-200px) translateY(0) rotate(0deg);
+            }
+
+            25% {
+                transform: translateX(25vw) translateY(-50px) rotate(5deg);
+            }
+
+            50% {
+                transform: translateX(50vw) translateY(0) rotate(0deg);
+            }
+
+            75% {
+                transform: translateX(75vw) translateY(50px) rotate(-5deg);
+            }
+
+            100% {
+                transform: translateX(calc(100vw + 200px)) translateY(0) rotate(0deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sky">
+        <div class="airplane">\
+            <img src="img/back.png" alt="" style="background-color: none;">
+            <div class="body"> "Travel about" generally means to journey from place to place, either for leisure, work,
+                or other purposes. It can involve various modes of transportation and destinations, from short trips to
+                long journeys. Essentially, it encompasses the act of moving from one location to another. </div>
+        </div>
+    </div>
+</body>
+
+</html>

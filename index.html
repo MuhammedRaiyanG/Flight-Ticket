@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Max Bike Showroom</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="Introducing Emirates Courier Express _ Emirates.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <header>
+        <h1>Low Budget Trip</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="about.html">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Flight Ticket Booking</h2>
+        <p>Book Now</p>
+        <a href="#bikes" class="btn">Explore world</a>
+    </section>
+
+    <section id="bikes" class="bike-gallery">
+        <h2>🏁 Travel Time</h2>
+        <div class="bike-list">
+            <div class="bike-card">
+                <img src="img/Casio-Infinti-Mall-Malad-1-1.jpg" alt="Sport Bike">
+                <h3>Air Asia</h3>
+                <p>Rs. 1,20,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/download (1).jpg" alt="Cruiser">
+                <h3>IndiGo</h3>
+                <p>Rs. 1,85,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/download.jpg" alt="Electric Bike">
+                <h3>Shanhh Air</h3>
+                <p>Rs. 90,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+        </div>
+        <div class="bike-list">
+            <div class="bike-card">
+                <img src="img/images (1).jpg" alt="Sport Bike">
+                <h3>Spicejet</h3>
+                <p> max Rs.1,20,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/images (2).jpg" alt="Cruiser">
+                <h3>United</h3>
+                <p> max Rs.1,85,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/images (3).jpg" alt="Electric Bike">
+                <h3>scoot</h3>
+                <p>max Rs. 90,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+        </div>
+        <div class="bike-list">
+            <div class="bike-card">
+                <img src="img/images.jpg" alt="Sport Bike">
+                <h3>Lufthansa</h3>
+                <p>max Rs.1,20,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/istockphoto-1523414325-612x612.jpg" alt="Cruiser">
+                <h3>Southvest</h3>
+                <p>max Rs. 1,10000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+            <div class="bike-card">
+                <img src="img/VT-JRF_@_JFK,_2024-11-04.png" alt="Electric Bike">
+                <h3>Air India</h3>
+                <p>max Rs. 98,000</p>
+                <button onclick="orderNow('Omega Seamaster')">Order</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>A flight refers to the journey of an aircraft through the air, or more broadly, any movement through a medium
+            without contact with the ground. It involves the interaction of forces like lift, weight, thrust, and drag
+            to enable movement. Understanding these forces is crucial to how airplanes fly. </p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>📞 Call: +91 9876543210</p>
+        <p>📧 Email: support@maxbikeshowroom.com</p>
+        <a href="mailto:raiyanraiyan309@gmail.com" class="btn">
+            <link rel="Email" href="">Email Now
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Raiyan. All rights reserved.</p>
+    </footer>
+    <script>
+        function orderNow(watchName) {
+            // Optionally store watch name in local storage or session storage
+            localStorage.setItem("orderedWatch", watchName);
+
+            // Redirect to confirmation page
+            window.location.href = "ticket.html";
+        }
+    </script>
+
+</body>
+
+</html>
